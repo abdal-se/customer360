@@ -1,4 +1,4 @@
-         Django App to customer communication records
+         Django App for  customer communication records
 
 #Develop a screen to capture communication record
 
